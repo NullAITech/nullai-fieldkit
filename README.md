@@ -6,7 +6,7 @@ Say what you need to get done. FieldKit makes a short plan, watches what you are
 
 > You talk. It plans. It watches. It guides.
 
-Built by **[NullAI](https://nullai.tech)**. Find the tools in **[ZothOS](https://zothos.nullai.tech)** and the studio at **[Zoth Studio](https://zoth.nullai.tech)**.
+Built by **[NullAI](https://nullai.tech)**. Find the tools in **[ZothOS](https://zoth.tech/os)** and the studio at **[Zoth Studio](https://zoth.tech)**.
 
 FieldKit is built for Ray-Ban Meta glasses. It is not affiliated with or endorsed by Meta.
 
@@ -185,8 +185,8 @@ no entry features built.
 ## Where to find us
 
 - Company: **[NullAI](https://nullai.tech)**
-- Studio: **[Zoth Studio](https://zoth.nullai.tech)**
-- Tools home: **[ZothOS](https://zothos.nullai.tech)**
+- Studio: **[Zoth Studio](https://zoth.tech)**
+- Tools home: **[ZothOS](https://zoth.tech/os)**
 - Meta dev skills (published during the hackathon): **[NullAITech/meta-dev-skills](https://github.com/NullAITech/meta-dev-skills)** — eight agent skills for Meta's AI tooling: Model API, Muse models, open weights, Muse Code, Wearables DAT.
 
 Built by NullAI Tech. Working codename during development: **ZOTH FIELDKIT**.
