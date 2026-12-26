@@ -190,3 +190,7 @@ no entry features built.
 - Meta dev skills (published during the hackathon): **[NullAITech/meta-dev-skills](https://github.com/NullAITech/meta-dev-skills)** — eight agent skills for Meta's AI tooling: Model API, Muse models, open weights, Muse Code, Wearables DAT.
 
 Built by NullAI Tech. Working codename during development: **ZOTH FIELDKIT**.
+
+---
+
+**Ecosystem:** [nullai.tech](https://nullai.tech) · [zoth.tech](https://zoth.tech) · [1nc0gn30.si](https://1nc0gn30.si) · [nealfrazier.tech](https://www.nealfrazier.tech)
